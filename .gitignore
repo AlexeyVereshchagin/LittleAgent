@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+build/
+dist/
+data/
+cache/
+start/
+tools/*.exe
+update_signing_key.txt
+.venv/
+release/
+видео/
+copy/
+ready/
